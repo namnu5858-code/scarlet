@@ -41,7 +41,7 @@
   <div class="box">
     <input id="apiKey" type="password" placeholder="Dán Gemini API Key (chỉ dùng để test local)" />
     <input id="prompt" type="text" placeholder="Nhập câu hỏi cho AI..." />
-    <button id="askBtn">Gửi &amp; Đọc thử</button>
+    <button id="askBtn">Gửi & Đọc thử</button>
     <textarea id="reply" readonly placeholder="Câu trả lời sẽ hiện ở đây..."></textarea>
   </div>
 
@@ -67,9 +67,8 @@
 
       replyEl.value = "Đang nghĩ...";
       try {
-        // Đổi model nếu cần theo tài khoản của bạn
         const res = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
           {
             method: "POST",
             headers: { "Content-Type": "application/json" },
